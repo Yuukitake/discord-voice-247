@@ -1,0 +1,19 @@
+{
+  "name": "discord-voice-247",
+  "version": "1.0.0",
+  "description": "Minimal 24/7 Discord voice-channel afk bot with slash commands and Render 11-minute keep-alive",
+  "main": "src/index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "discord.js": "^14.28.1",
+    "dotenv": "^16.4.7",
+    "libsodium-wrappers": "^0.8.4"
+  }
+}
